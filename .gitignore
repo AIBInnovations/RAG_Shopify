@@ -1,7 +1,4 @@
 # Environment variables (NEVER commit these)
-.env
-.env.local
-.env.production
 
 # Python
 __pycache__/
@@ -13,7 +10,6 @@ venv/
 .venv/
 
 # IDE
-.vscode/
 .idea/
 
 # OS
@@ -22,3 +18,5 @@ Thumbs.db
 
 # Data exports (may contain sensitive store data)
 data/*.csv
+config.bat
+node_modules
