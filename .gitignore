@@ -18,5 +18,5 @@ Thumbs.db
 
 # Data exports (may contain sensitive store data)
 data/*.csv
-config.bat
 node_modules
+config.bat
